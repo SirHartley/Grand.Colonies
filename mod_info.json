@@ -2,7 +2,7 @@
     "id": "GrandColonies",
     "name": "Grand.Colonies",
     "author": "SirHartley & Lukas04",
-    "version": "2.1.b",
+    "version": "2.1.c",
     "description": "Adds infinite additional building slots to a colony.",
     "gameVersion": "0.98.5a-RC6",
     "jars":["jars/GrandColonies.jar"],
